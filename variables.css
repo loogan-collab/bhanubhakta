@@ -1,0 +1,34 @@
+/* css/variables.css */
+:root {
+  /* Colors */
+  --color-primary-navy: #0B1F33;
+  --color-dark-navy: #071522;
+  --color-burgundy: #6E1F2A;
+  --color-gold: #C9A45C;
+  --color-ivory: #F7F4ED;
+  --color-white: #FFFFFF;
+  --color-soft-gray: #E8EAED;
+  --color-text-gray: #59636E;
+
+  /* Typography */
+  --font-heading: 'Playfair Display', 'Cormorant Garamond', serif;
+  --font-body: 'Inter', 'Manrope', 'Source Sans 3', sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 6rem;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(11, 31, 51, 0.05);
+  --shadow-md: 0 4px 12px rgba(11, 31, 51, 0.08);
+  --shadow-lg: 0 12px 24px rgba(11, 31, 51, 0.12);
+  --shadow-gold: 0 4px 12px rgba(201, 164, 92, 0.2);
+
+  /* Transitions */
+  --transition-fast: 0.2s ease-in-out;
+  --transition-normal: 0.3s ease-in-out;
+  --transition-slow: 0.5s ease-in-out;
+}
