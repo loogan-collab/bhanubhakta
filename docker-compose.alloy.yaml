@@ -1,0 +1,8 @@
+services:
+  site:
+    image: nginx:1.27-alpine
+    network_mode: host
+    volumes:
+      - .:/workspace:ro
+      - ./.alloy/nginx.conf:/etc/nginx/nginx.conf:ro
+    restart: unless-stopped
